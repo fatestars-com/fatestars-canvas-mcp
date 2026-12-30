@@ -1,0 +1,14 @@
+{
+  "name": "fatestars-canvas-mcp",
+  "displayName": "Fatestars AI Storyboard Canvas, MyWorld 3D & ChatCut MCP",
+  "description": "Zero-install Streamable HTTP MCP server for Claude Code, Cursor, Codex & Windsurf to orchestrate infinite AI storyboard canvases, MyWorld 3D virtual camera blocking, ChatCut WebCodecs video editing, and 114+ flagship AI video/image/LLM models.",
+  "homepage": "https://www.fatestars.com/mcp",
+  "documentation": "https://www.fatestars.com/mcp",
+  "manifest": "https://www.fatestars.com/.well-known/mcp.json",
+  "mcpServers": {
+    "fatestars-canvas": {
+      "type": "streamable-http",
+      "url": "https://www.fatestars.com/api/flow/remote-agent/mcp"
+    }
+  }
+}
